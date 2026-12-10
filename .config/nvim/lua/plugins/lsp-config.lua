@@ -128,5 +128,6 @@ vim.lsp.enable("protols")
 -- harper-ls
 vim.lsp.config("harper_ls", {
   capabilities = capabilities,
+  filetypes = {"markdown"}
 })
 vim.lsp.enable("harper_ls")

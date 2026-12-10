@@ -1,7 +1,9 @@
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "markdown",
   callback = function()
-    vim.opt_local.textwidth = 101
+    vim.opt_local.textwidth = 120
+    --vim.cmd("normal! gg gqG")
+    vim.opt_local.wrap = true
   end,
 })
 

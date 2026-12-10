@@ -30,6 +30,8 @@ vim.o.cmdheight = 1
 require("vim._core.ui2").enable({
   enable = true,
   msg = {
+    timeout = 5000,
+    maxheight = 0.5,
     targets = {
       [""] = "msg",
       empty = "cmd",
@@ -58,15 +60,8 @@ require("vim._core.ui2").enable({
       wmsg = "msg",
       typed_cmd = "cmd",
     },
-    cmd = {
-      height = 0.5,
-    },
     dialog = {
       height = 0.5,
-    },
-    msg = {
-      height = 0.3,
-      timeout = 5000,
     },
     pager = {
       height = 0.5,
